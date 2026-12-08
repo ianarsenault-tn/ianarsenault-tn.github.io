@@ -1,2 +1,3 @@
-# ianarsenault-tn.github.io
-Public key and OAuth callback for Personal Model Y Assistant
+# Application verification
+
+This site hosts a public verification key and a sign-in callback.
